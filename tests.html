@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>انتخاب آزمون</title>
+  <link rel="icon" type="image/png" href="Assets/favicon.png" />
+  <style>
+    /* Import Vazirmatn font */
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap');
+
+    body {
+      font-family: 'Vazirmatn', Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 2rem;
+      max-width: 700px;
+      margin: auto;
+      direction: rtl;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #333;
+    }
+    .test-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    a {
+      display: block;
+      padding: 1rem 1.5rem;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      text-align: center;
+      transition: background-color 0.3s ease;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    a:hover {
+      background-color: #0056b3;
+    }
+    .back {
+      margin-top: 2rem;
+      display: inline-block;
+      color: #007bff;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>یک آزمون را برای شرکت انتخاب کنید</h1>
+  <div class="test-list">
+    <a href="felder.html">آزمون سبک یادگیری فلدر-سیلورمن</a>
+    <a href="mbti.html" >آزمون شخصیت‌شناسی MBTI</a>
+    </div>
+
+  <div class="back" onclick="window.location.href='index.html'">→ بازگشت به صفحه اصلی</div>
+</body>
+</html>
